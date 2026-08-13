@@ -1,0 +1,32 @@
+{
+    "https://rstudio-connect.awscmh2.k8s.indeed.tech/": {
+        "server_url": "https://rstudio-connect.awscmh2.k8s.indeed.tech/",
+        "filename": "/Users/shingot/Code/ck_CoP/consolidation_of_products",
+        "app_url": "https://rstudio-connect.awscmh2.k8s.indeed.tech/content/6ae6fb69-c8d7-4886-b8dc-cfe0e73d8c3f/",
+        "app_id": "6ae6fb69-c8d7-4886-b8dc-cfe0e73d8c3f",
+        "app_guid": "6ae6fb69-c8d7-4886-b8dc-cfe0e73d8c3f",
+        "title": "st_CoP",
+        "app_mode": "python-streamlit",
+        "app_store_version": 1
+    },
+    "https://posit-connect.indeed.tech/": {
+        "server_url": "https://posit-connect.indeed.tech/",
+        "filename": "/Users/shingot/Code/ck_CoP/consolidation_of_products",
+        "app_url": "https://posit-connect.indeed.tech/content/6ae6fb69-c8d7-4886-b8dc-cfe0e73d8c3f/",
+        "app_id": "6ae6fb69-c8d7-4886-b8dc-cfe0e73d8c3f",
+        "app_guid": "6ae6fb69-c8d7-4886-b8dc-cfe0e73d8c3f",
+        "title": "st_CoP",
+        "app_mode": "python-streamlit",
+        "app_store_version": 1
+    },
+    "https://posit-connect.indeed.tech": {
+        "server_url": "https://posit-connect.indeed.tech",
+        "filename": "/Users/ckane/consolidation_of_products",
+        "app_url": "https://posit-connect.indeed.tech/content/ed962a71-5023-4d1e-9dc1-6f7769025fdd/",
+        "app_id": "ed962a71-5023-4d1e-9dc1-6f7769025fdd",
+        "app_guid": "ed962a71-5023-4d1e-9dc1-6f7769025fdd",
+        "title": "ohp(qa)",
+        "app_mode": "python-streamlit",
+        "app_store_version": 1
+    }
+}
